@@ -3,9 +3,6 @@ name: 编译怠速记录
 on:
   workflow_dispatch:
   push:
-    paths:
-      - 'app.zip'
-      - '.github/workflows/build.yml'
 
 jobs:
   build:
